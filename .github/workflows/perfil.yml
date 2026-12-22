@@ -1,0 +1,46 @@
+name: perfil
+
+on:
+  schedule:
+    - cron: "17 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: cobrinha comendo os commits
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/cobra-dark.svg?color_snake=white&color_dots=#161b22,#484f58,#8b949e,#c9d1d9,#f0f6fc
+            dist/cobra-light.svg?color_snake=black&color_dots=#ebedf0,#c9d1d9,#8b949e,#57606a,#24292f
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: copia do banner (se o site cair, fica a ultima)
+        env:
+          COPIA: https://raw.githubusercontent.com/${{ github.repository }}/output
+          BANNER: https://profilekit.vercel.app/api/glitch?text=%E4%BA%9C%E4%BA%BA%20003&size=100&width=846&height=170&hide_border=true&hide_bar=true
+        run: |
+          mkdir -p dist
+          baixa() {
+            curl -fsSL --retry 3 "$2" -o "dist/$1" && grep -q "003" "dist/$1" || curl -fsSL "$COPIA/$1" -o "dist/$1"
+          }
+          baixa glitch-dark.svg "$BANNER&color=ffffff&bg_color=0d1117&border_color=0d1117"
+          baixa glitch-light.svg "$BANNER&color=1f2328&bg_color=ffffff&border_color=ffffff"
+
+      - name: publicar na branch output
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
