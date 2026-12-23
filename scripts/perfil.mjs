@@ -1,3 +1,4 @@
+// Pra trocar as frases do banner, procure "servidor morreu?"; as da serpente, "nenhum commit".
 // Gera o banner e a serpente do perfil. Roda no GitHub Actions, sem dependencias.
 import { mkdirSync, writeFileSync, readFileSync } from 'node:fs';
 
