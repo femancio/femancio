@@ -1,13 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/femancio/femancio/output/glitch-light.svg">
-  <img alt="亜人 003" width="100%" src="https://raw.githubusercontent.com/femancio/femancio/output/glitch-dark.svg">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2400&pause=1100&color=24292F&center=true&vCenter=true&width=520&height=44&lines=infra+e+automa%C3%A7%C3%A3o+para+servidores+de+jogos;subject+003+%2F%2F+status%3A+imortal;servidor+morreu%3F+restart%3A+always">
-  <img alt="Infra e automação para servidores de jogos" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2400&pause=1100&color=C9D1D9&center=true&vCenter=true&width=520&height=44&lines=infra+e+automa%C3%A7%C3%A3o+para+servidores+de+jogos;subject+003+%2F%2F+status%3A+imortal;servidor+morreu%3F+restart%3A+always">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/femancio/femancio/output/banner-light.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/femancio/femancio/output/banner-dark-m.svg">
+  <img alt="亜人 003. Infra e automação para servidores de jogos. Servidor morreu? restart: always." width="100%" src="https://raw.githubusercontent.com/femancio/femancio/output/banner-dark.svg">
 </picture>
 
 </div>
@@ -37,8 +33,9 @@ services:
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/femancio/femancio/output/cobra-light.svg">
-  <img alt="Cobrinha comendo o gráfico de commits" width="100%" src="https://raw.githubusercontent.com/femancio/femancio/output/cobra-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/femancio/femancio/output/serpente-light.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/femancio/femancio/output/serpente-dark-m.svg">
+  <img alt="Serpente de faixas devorando o gráfico de commits, que regenera" width="100%" src="https://raw.githubusercontent.com/femancio/femancio/output/serpente-dark.svg">
 </picture>
 
 </div>
